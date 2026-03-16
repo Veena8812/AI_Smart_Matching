@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Smart Matching</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1>AI Smart Matching (NLP)</h1>
+
+<form action="/predict" method="post">
+
+<textarea name="text" placeholder="Enter skills or resume text"></textarea>
+
+<br><br>
+
+<button type="submit">Match Job</button>
+
+</form>
+
+{% if result %}
+<h2>Best Match: {{ result }}</h2>
+{% endif %}
+
+</body>
+</html>
